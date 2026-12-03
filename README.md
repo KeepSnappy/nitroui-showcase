@@ -22,7 +22,9 @@ With the app installed, run the tab navigation smoke flow using `maestro test .m
 
 An instrumented build ran the full 37-step Loop journey. KeepSnappy raised no false alarm in the unchanged A/A control. Its three runs returned **No change**, with 27 of 30 places judged. [Release A/A verdict](https://keepsnappy.com/s/nsf3t33cOCfWVron7nDjVQ)
 
-Each demo change also returned **No change**, with zero findings and no stored AI cause. [Per-row dates](https://keepsnappy.com/s/FMETyTwQmKa04eGOE6iusA) · [Fresh comment props](https://keepsnappy.com/s/Em4Z61uLAo7KwuNWdxZH4g) · [Eager profile tabs](https://keepsnappy.com/s/6g9-tly40Aql0yA00RlNxA)
+The chat loading change in [PR #1](https://github.com/KeepSnappy/nitroui-showcase/pull/1) received **Worse** on the first tap to open a conversation. During a background fetch, the changed screen removes its message list and mounts it again. The unchanged build mounted 50 message bubbles per run. The changed build mounted 319 in each of three runs. [Release verdict](https://keepsnappy.com/s/PeNVRTLSB9ALFLoR8u97QQ)
+
+The two other examples received **No change**. [Comment text](https://github.com/KeepSnappy/nitroui-showcase/pull/2) · [Profile tabs](https://github.com/KeepSnappy/nitroui-showcase/pull/3)
 
 ## License
 
