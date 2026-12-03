@@ -1,0 +1,8 @@
+diff --git a/src/NitroRendererHostConfig.ts b/src/NitroRendererHostConfig.ts
+--- a/src/NitroRendererHostConfig.ts
++++ b/src/NitroRendererHostConfig.ts
+@@ -317,3 +317,3 @@
+   const reconciler = createReconciler(HostConfig);
+-  if (__DEV__ === true) {
++  if (__DEV__ === true || (globalThis as { __ksMeasured?: boolean }).__ksMeasured === true) {
+     reconciler.injectIntoDevTools();

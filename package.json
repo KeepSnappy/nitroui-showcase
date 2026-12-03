@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "@tanstack/react-query": "5.104.2",
+    "nitro-ui-cli": "0.3.0",
+    "nitro-ui-core": "0.3.0",
+    "nitro-ui-glass": "0.3.0",
+    "nitro-ui-navigation": "0.3.0",
+    "nitro-ui-renderer": "0.3.0",
+    "nitro-ui-runtime": "0.3.0",
+    "react": "19.3.0",
+    "zustand": "5.0.15"
+  },
+  "name": "nitroui-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "nitro-ui prepare",
+    "start": "nitro-ui start",
+    "ios": "nitro-ui ios",
+    "typecheck": "tsc --noEmit",
+    "keepsnappy": "npx --yes --package=@keepsnappy/agent@0.1.0-alpha.35 keepsnappy"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  },
+  "patchedDependencies": {
+    "nitro-ui-renderer@0.3.0": "patches/nitro-ui-renderer@0.3.0.patch"
+  },
+  "license": "MIT"
+}

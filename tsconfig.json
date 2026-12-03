@@ -1,0 +1,12 @@
+{
+  "extends": "nitro-ui-cli/tsconfig.json",
+  "include": [
+    "src"
+  ],
+  "compilerOptions": {
+    "lib": [
+      "ESNext",
+      "DOM"
+    ]
+  }
+}

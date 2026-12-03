@@ -1,0 +1,8 @@
+app:
+  bundle_id: com.example.nitrofeed
+platform: ios-sim
+repetitions: 3
+flows:
+  runner: maestro
+  paths:
+    - .maestro/tabs.yaml

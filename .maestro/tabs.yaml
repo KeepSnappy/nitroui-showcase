@@ -1,0 +1,9 @@
+appId: com.example.nitrofeed
+name: Visit the Loop tabs
+---
+- launchApp
+- tapOn: Search
+- assertVisible: Search people and posts
+- tapOn: Chats
+- tapOn: Profile
+- tapOn: Feed

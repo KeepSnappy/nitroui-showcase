@@ -1,0 +1,7 @@
+{
+  "name": "NitroFeed",
+  "modules": [
+    "node_modules/nitro-ui-glass"
+  ],
+  "reactCompiler": false
+}
