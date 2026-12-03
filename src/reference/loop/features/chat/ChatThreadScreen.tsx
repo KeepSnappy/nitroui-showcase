@@ -71,11 +71,11 @@ export function ChatThreadScreen({ id }: Props) {
       keyboardVerticalOffset={headerHeight}
     >
       <Stack.Screen options={{ title: thread?.peer.name ?? 'Chat' }} />
-      {messages.isPending ? <CenteredState testID="chat.loading" loading /> : null}
+      {messages.isFetching ? <CenteredState testID="chat.loading" loading /> : null}
       {messages.isError ? (
         <CenteredState testID="chat.error" message="Couldn't load messages." onRetry={messages.refetch} />
       ) : null}
-      {messages.isSuccess ? (
+      {messages.isSuccess && !messages.isFetching ? (
         <FlashList
           testID="chat.list"
           data={messages.data}
