@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from '../../../../host/native';
 import { Avatar } from '../../ui/Avatar';
-import { formatCount } from '../../ui/format';
+import { formatCount, timeAgo } from '../../ui/format';
 import { colors, font, spacing } from '../../ui/theme';
 import { useSettings } from '../../stores/settings';
 import { useFeedActions } from './FeedActions';
@@ -37,7 +37,7 @@ export const PostCard = memo(function PostCard({ id }: Props) {
             {post.author.name}
           </Text>
           <Text style={styles.meta} numberOfLines={1}>
-            @{post.author.handle} · {new Date(post.createdAt).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}
+            @{post.author.handle} · {timeAgo(post.createdAt)}
           </Text>
         </View>
       </Pressable>

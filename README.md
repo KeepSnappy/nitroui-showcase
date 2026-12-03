@@ -20,7 +20,9 @@ With the app installed, run the tab navigation smoke flow using `maestro test .m
 
 [The NitroUI opt-in patch](patches/nitro-ui-renderer@0.3.0.patch) lets a profiling client register its DevTools hook during an active Release capture.
 
-An instrumented build ran the full 37-step Loop journey. The unchanged control and each of the three demo changes returned **No change**, with 27 of 30 places judged and no stored AI cause. These pages are the results from that build. [Control](https://keepsnappy.com/s/nsf3t33cOCfWVron7nDjVQ) · [Per-row dates](https://keepsnappy.com/s/FMETyTwQmKa04eGOE6iusA) · [Fresh comment props](https://keepsnappy.com/s/Em4Z61uLAo7KwuNWdxZH4g) · [Eager profile tabs](https://keepsnappy.com/s/6g9-tly40Aql0yA00RlNxA)
+An instrumented build ran the full 37-step Loop journey. KeepSnappy raised no false alarm in the unchanged A/A control. Its three runs returned **No change**, with 27 of 30 places judged. [Release A/A verdict](https://keepsnappy.com/s/nsf3t33cOCfWVron7nDjVQ)
+
+Each demo change also returned **No change**, with zero findings and no stored AI cause. [Per-row dates](https://keepsnappy.com/s/FMETyTwQmKa04eGOE6iusA) · [Fresh comment props](https://keepsnappy.com/s/Em4Z61uLAo7KwuNWdxZH4g) · [Eager profile tabs](https://keepsnappy.com/s/6g9-tly40Aql0yA00RlNxA)
 
 ## License
 
