@@ -45,7 +45,7 @@ export function PostScreen({ id }: Props) {
       <Stack.Screen options={{ title: post.data.author.name }} />
       <FlashList
         testID="post.comments.list"
-        data={comments.data}
+        data={comments.data?.map(comment => ({ ...comment, text: comment.text.trim() }))}
         renderItem={renderComment}
         keyExtractor={keyExtractor}
         ListHeaderComponent={
