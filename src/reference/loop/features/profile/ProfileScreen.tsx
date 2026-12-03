@@ -61,7 +61,7 @@ export function ProfileScreen({ userId }: Props) {
       <ProfileHeader user={user.data} isMe={isMe} />
       <Tabs tabs={isMe ? MY_TABS : OTHER_TABS} active={tab} onChange={changeTab} testID="profile.tab" />
       <View style={styles.pages}>
-        {visited.map(key => (
+        {(isMe ? MY_TABS : OTHER_TABS).map(({ key }) => (
           <View key={key} style={[styles.page, key !== tab && styles.hidden]}>
             <MediaGrid userId={userId} tab={key} onOpenPost={openPost} />
           </View>
